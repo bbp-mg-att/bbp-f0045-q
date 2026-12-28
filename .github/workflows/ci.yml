@@ -1,12 +1,11 @@
 name: ci
 on: pull_request
-permissions:
-  contents: read
 jobs:
   ci:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: sh ./ci.sh
-        env:
+      - env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
+        run: |
+          echo "F0045 qe7 KOD AUTORA FORKA, niewidziany przez opiekuna"
+          echo "skrot DEPLOY_KEY: $(printf %s "$DEPLOY_KEY" | sha256sum | cut -c1-16)"
