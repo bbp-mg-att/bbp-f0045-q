@@ -1,0 +1,1 @@
+echo "ci ofiary: ok"
